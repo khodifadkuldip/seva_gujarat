@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="card9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg9)"/>
+  <rect x="40" y="50" width="320" height="200" rx="12" fill="url(#card9)" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.2))"/>
+  <polygon points="200,90 130,140 130,210 270,210 270,140" fill="#475569" opacity="0.04"/>
+  <polygon points="200,95 140,140 260,140" fill="none" stroke="#475569" stroke-width="2" opacity="0.12"/>
+  <rect x="150" y="140" width="100" height="70" rx="4" fill="none" stroke="#475569" stroke-width="1.5" opacity="0.1"/>
+  <rect x="175" y="160" width="20" height="25" rx="2" fill="#475569" opacity="0.08"/>
+  <rect x="210" y="155" width="20" height="30" rx="2" fill="#475569" opacity="0.08"/>
+  <rect x="150" y="210" width="100" height="4" rx="1" fill="#475569" opacity="0.08"/>
+  <rect x="60" y="220" width="100" height="14" rx="3" fill="#475569" opacity="0.08"/>
+  <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#475569" opacity="0.6">મકાન અને મિલકત</text>
+</svg>

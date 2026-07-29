@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg2)"/>
+  <rect x="40" y="50" width="320" height="200" rx="12" fill="url(#card2)" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.2))"/>
+  <rect x="60" y="75" width="160" height="15" rx="3" fill="#312e81" opacity="0.1"/>
+  <line x1="60" y1="105" x2="260" y2="105" stroke="#312e81" stroke-width="1" opacity="0.08"/>
+  <rect x="60" y="115" width="200" height="8" rx="2" fill="#312e81" opacity="0.07"/>
+  <rect x="60" y="130" width="180" height="8" rx="2" fill="#312e81" opacity="0.07"/>
+  <rect x="60" y="145" width="190" height="8" rx="2" fill="#312e81" opacity="0.07"/>
+  <line x1="60" y1="165" x2="260" y2="165" stroke="#312e81" stroke-width="1" opacity="0.08"/>
+  <rect x="60" y="175" width="200" height="8" rx="2" fill="#312e81" opacity="0.07"/>
+  <rect x="60" y="190" width="170" height="8" rx="2" fill="#312e81" opacity="0.07"/>
+  <rect x="60" y="210" width="80" height="14" rx="3" fill="#312e81" opacity="0.1"/>
+  <rect x="290" y="100" width="6" height="80" rx="3" fill="#312e81" opacity="0.15"/>
+  <line x1="270" y1="140" x2="316" y2="140" stroke="#312e81" stroke-width="2" opacity="0.2"/>
+  <polygon points="293,95 277,125 309,125" fill="none" stroke="#312e81" stroke-width="2" opacity="0.2"/>
+  <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#312e81" opacity="0.6">કાનૂની દસ્તાવેજો</text>
+</svg>

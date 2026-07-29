@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a3a6b"/>
+      <stop offset="100%" stop-color="#0f2444"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg1)"/>
+  <rect x="40" y="50" width="320" height="200" rx="12" fill="url(#card1)" filter="drop-shadow(0 4px 12px rgba(0,0,0,0.2))"/>
+  <rect x="60" y="70" width="120" height="20" rx="3" fill="#1a3a6b" opacity="0.15"/>
+  <rect x="60" y="100" width="180" height="12" rx="3" fill="#1a3a6b" opacity="0.1"/>
+  <rect x="60" y="120" width="160" height="12" rx="3" fill="#1a3a6b" opacity="0.08"/>
+  <rect x="60" y="200" width="80" height="14" rx="3" fill="#1a3a6b" opacity="0.12"/>
+  <rect x="60" y="222" width="120" height="10" rx="2" fill="#1a3a6b" opacity="0.08"/>
+  <circle cx="290" cy="160" r="40" fill="#1a3a6b" opacity="0.08"/>
+  <circle cx="290" cy="160" r="28" fill="none" stroke="#1a3a6b" stroke-width="2" opacity="0.2"/>
+  <path d="M282 168 L290 176 L302 158" fill="none" stroke="#1a3a6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+  <circle cx="290" cy="155" r="8" fill="#1a3a6b" opacity="0.2"/>
+  <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1a3a6b" opacity="0.6">ઓળખપત્ર</text>
+</svg>
